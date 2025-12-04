@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conservar Sostenible - Módulo Ambiental</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    </head>
+<body>
+    <main>
+        <section class="hero">
+            <h2>Sistema de Gestión Ambiental</h2>
+            <p>Monitoreo, registro de especies y gestión de voluntarios</p>
+        </section>
+
+<section class="formulario-registro">
+    <h3><i class="fas fa-plus-circle"></i> Registrar Nueva Especie</h3>
+    <form id="registroEspecie">
+        <div class="form-group">
+            <label for="nombre"><i class="fas fa-leaf"></i> Nombre Común/Científico:</label>
+            <input type="text" id="nombre" required>
+        </div>
+        <div class="form-group">
+            <label for="tipo"><i class="fas fa-paw"></i> Tipo:</label>
+            <select id="tipo" required>
+                <option value="flora">Flora</option>
+                <option value="fauna">Fauna</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="ubicacion"><i class="fas fa-map-marker-alt"></i> Ubicación del Registro:</label>
+            <input type="text" id="ubicacion" required>
+        </div>
+        <div class="form-group">
+            <label for="estado"><i class="fas fa-heartbeat"></i> Estado de Conservación:</label>
+            <select id="estado" required>
+                <option value="estable">Estable</option>
+                <option value="vulnerable">Vulnerable</option>
+                <option value="en-peligro">En Peligro</option>
+            </select>
+        </div>
+        <button type="submit" class="btn-guardar">
+            <i class="fas fa-save"></i> Guardar Especie
+        </button>
+    </form>
+    </section>
+        <section class="lista-registros">
+            <h3><i class="fas fa-list"></i> Especies Registradas</h3>
+            <div id="tablaEspecies">
+                <p class="mensaje-vacio">No hay especies registradas aún.</p>
+            </div>
+        </section>
+
+        <section class="formulario-monitoreo">
+            <h3><i class="fas fa-thermometer-half"></i> Registrar Monitoreo Ambiental</h3>
+            <form id="registroMonitoreo">
+                <div class="form-group">
+                    <label for="fechaMonitoreo"><i class="fas fa-calendar-alt"></i> Fecha:</label>
+                    <input type="date" id="fechaMonitoreo" required>
+                </div>
+                <div class="form-group">
+                    <label for="temperatura"><i class="fas fa-temperature-high"></i> Temperatura (°C):</label>
+                    <input type="number" id="temperatura" step="0.1" required>
+                </div>
+                <div class="form-group">
+                    <label for="ph"><i class="fas fa-water"></i> Nivel de pH:</label>
+                    <input type="number" id="ph" step="0.1" required>
+                </div>
+                <button type="submit" class="btn-guardar">
+                    <i class="fas fa-flask"></i> Registrar Monitoreo
+                </button>
+            </form>
+        </section>
+
+        <section class="lista-monitoreo">
+            <h3><i class="fas fa-chart-bar"></i> Historial de Monitoreo</h3>
+            <div id="tablaMonitoreo">
+                <p class="mensaje-vacio">No hay registros de monitoreo aún.</p>
+            </div>
+        </section>
+
+        <section class="formulario-usuarios">
+            <h3><i class="fas fa-user-plus"></i> Registrar Usuario/Voluntario</h3>
+            <form id="registroUsuario">
+                <div class="form-group">
+                    <label for="nombreUsuario"><i class="fas fa-id-badge"></i> Nombre Completo:</label>
+                    <input type="text" id="nombreUsuario" required>
+                </div>
+                <div class="form-group">
+                    <label for="rol"><i class="fas fa-user-tag"></i> Rol:</label>
+                    <select id="rol" required>
+                        <option value="voluntario">Voluntario</option>
+                        <option value="investigador">Investigador</option>
+                        <option value="admin">Administrador</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="contacto"><i class="fas fa-envelope"></i> Contacto:</label>
+                    <input type="email" id="contacto" required>
+                </div>
+                <button type="submit" class="btn-guardar">
+                    <i class="fas fa-user-check"></i> Guardar Usuario
+                </button>
+            </form>
+        </section>
+
+        <section class="lista-usuarios">
+            <h3><i class="fas fa-users"></i> Listado de Usuarios</h3>
+            <div id="tablaUsuarios">
+                <p class="mensaje-vacio">No hay usuarios registrados aún.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2025 Conservar Sostenible - GA7-220501096-AA3-EV01</p>
+        <p>SENA - Tecnología en Análisis y Desarrollo de Software</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    
+    <script src="script.js"></script>
+    <script src="graficos.js"></script>
+</body>
+</html>
